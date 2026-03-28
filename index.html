@@ -165,6 +165,57 @@ td.ok{color:#4ade80}
 
 .empty{text-align:center;color:#4a3520;padding:28px;font-size:.88rem}
 
+/* ===== Responsive — teléfono ===== */
+@media(max-width:640px){
+  body{padding:16px 8px}
+  h1{font-size:1.5rem;margin-bottom:20px}
+
+  .card{padding:16px 12px;border-radius:10px}
+  .card h2{font-size:.78rem;margin-bottom:14px}
+
+  /* forms: stack vertically */
+  .form-row{flex-direction:column;gap:10px}
+  .fg{min-width:0!important;max-width:none!important}
+  .btn{width:100%;text-align:center;padding:12px}
+
+  /* summary grid: 2 columns */
+  .summary{grid-template-columns:repeat(2,1fr);gap:10px}
+  .stat{padding:14px 10px}
+  .stat .val{font-size:1.4rem}
+  .stat .lbl{font-size:.62rem}
+
+  /* table: card-style stacked rows */
+  table{min-width:0}
+  thead{display:none}
+  tbody tr{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px 12px;
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  /* Producto name spans full width */
+  td:nth-child(1){grid-column:1/-1;font-weight:700;color:#d4a853;font-size:1rem;padding:4px 0}
+  /* pairs */
+  td{padding:3px 0;font-size:.84rem}
+  td:nth-child(1)::before{content:none}
+  td:nth-child(2)::before{content:'Inicial: ';color:#a07840;font-size:.7rem}
+  td:nth-child(3)::before{content:'Vendidos: ';color:#a07840;font-size:.7rem}
+  td:nth-child(4)::before{content:'Restante: ';color:#a07840;font-size:.7rem}
+  td:nth-child(5)::before{content:'Precio: ';color:#a07840;font-size:.7rem}
+  td:nth-child(6)::before{content:'Ingresos: ';color:#a07840;font-size:.7rem}
+  td:nth-child(7){grid-column:1/-1}
+  td:nth-child(8){grid-column:1/-1;text-align:right}
+
+  /* fiado */
+  .fiado-header{padding:10px 12px;flex-wrap:wrap}
+  .fnombre{font-size:.88rem}
+  .ftotal{font-size:.85rem}
+  .mov-item{flex-wrap:wrap;gap:6px;padding:6px 2px;font-size:.8rem}
+  .mov-monto{min-width:auto}
+  .fecha-label{font-size:.65rem;flex-wrap:wrap;gap:4px}
+}
+
 /* fiado */
 .fiado-persona{border:1px solid rgba(251,146,60,.2);border-radius:10px;margin-bottom:10px;overflow:hidden}
 .fiado-header{
